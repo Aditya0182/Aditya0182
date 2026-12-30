@@ -23,7 +23,7 @@ Currently a Computer Science student at Krishna Engineering College
 
 - 💬 Ask me about anything, **Always Happy To Help!**
 
-- 📫 Reach me out at **aditya.ac2002@gmail.com**
+- 📫 Reach me out at **chaudharyadi0218@gmail.com**
 
 - 📄 My Resume: [Resume](https://drive.google.com/file/d/1dpWyatGzWV10XLL3jlHFLrnubVdIs33W/view?usp=drive_link)
 
